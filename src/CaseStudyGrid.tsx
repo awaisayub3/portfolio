@@ -1,4 +1,7 @@
+<<<<<<< HEAD
 import GessMockup from './GessMockup'
+=======
+>>>>>>> origin/main
 import { T, DISCIPLINE_COLORS } from './tokens'
 import type { Work } from './tokens'
 import { CASES } from './caseStudies'
@@ -38,7 +41,11 @@ export default function CaseStudyGrid({ works, mode, onOpen }: { works: Work[]; 
               <button key={w.id} onClick={() => onOpen(w)} className="r-cg-card" aria-label={`Open case study: ${w.title}`}
                 style={{ textAlign: 'left', padding: 0, border: `1px solid ${T.border}`, borderRadius: 8, overflow: 'hidden', background: T.surface, color: T.text, cursor: 'pointer', fontFamily: 'inherit', display: 'flex', flexDirection: 'column' }}>
                 <div style={{ aspectRatio: '4 / 3', overflow: 'hidden', position: 'relative' }}>
+<<<<<<< HEAD
                   {w.id === 1 ? <GessMockup fill /> : <img src={w.img} alt={w.alt} loading="lazy" className="r-cg-img" style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }} />}
+=======
+                  <img src={w.img} alt={w.alt} loading="lazy" className="r-cg-img" style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }} />
+>>>>>>> origin/main
                   <span style={{ position: 'absolute', top: 12, left: 12, fontSize: 10, fontWeight: 700, letterSpacing: '0.1em', textTransform: 'uppercase', padding: '4px 9px', borderRadius: 2, background: 'var(--bg)', color: dc.text }}>{w.discipline}</span>
                   <span style={{ position: 'absolute', top: 12, right: 12, fontSize: 12, color: '#fff', fontVariantNumeric: 'tabular-nums', textShadow: '0 1px 6px rgba(0,0,0,0.6)' }}>{String(i + 1).padStart(2, '0')}</span>
                 </div>

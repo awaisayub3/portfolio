@@ -4,7 +4,10 @@ import ThemeToggle from './ThemeToggle'
 import type { Work } from './tokens'
 import { CASES } from './caseStudies'
 import { DETAILS } from './caseDetails'
+<<<<<<< HEAD
 import GessMockup from './GessMockup'
+=======
+>>>>>>> origin/main
 
 const SECTIONS = [
   { id: 'overview', label: 'Overview' },
@@ -70,7 +73,10 @@ export default function CaseStudy({ work, next, onClose, onNext }: { work: Work;
     <div
       ref={scroller}
       data-lenis-prevent
+<<<<<<< HEAD
       className={work.id === 1 ? 'cs-gess' : undefined}
+=======
+>>>>>>> origin/main
       style={{ position: 'fixed', inset: 0, zIndex: 500, overflowY: 'auto', background: T.bg, color: T.text, fontFamily: "'Outfit', sans-serif", animation: 'csIn 0.5s ease both' }}
     >
       <style>{`@keyframes csIn { from { opacity: 0; transform: translateY(24px) } to { opacity: 1; transform: none } }`}</style>
@@ -111,17 +117,23 @@ export default function CaseStudy({ work, next, onClose, onNext }: { work: Work;
           </dl>
         </section>
 
+<<<<<<< HEAD
         {work.id === 1 ? (
           <GessMockup />
         ) : (
           <>
+=======
+>>>>>>> origin/main
         <div style={{ position: 'relative', borderRadius: 8, overflow: 'hidden', border: `1px solid ${T.border}` }} className="r-cs-img">
           <img src={work.img} alt={work.alt} style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }} />
           <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(180deg, transparent 60%, rgba(8,8,8,0.6))' }} />
         </div>
         <p style={{ fontSize: 13, color: T.textMute, margin: '14px 0 0' }}>Mock visuals. Names, data, and results are illustrative.</p>
+<<<<<<< HEAD
           </>
         )}
+=======
+>>>>>>> origin/main
 
         <div className="grid grid-cols-1 md:grid-cols-3 r-cs-stats" style={{ margin: '72px 0', border: `1px solid ${T.border}`, borderRadius: 8, overflow: 'hidden' }}>
           {c.stats.map((s, i) => (
@@ -149,7 +161,16 @@ export default function CaseStudy({ work, next, onClose, onNext }: { work: Work;
           <article style={{ maxWidth: 780 }}>
             <section id="overview" className="r-cs-sec" style={sec}>
               <div style={eyebrow}>01 · Overview</div>
+<<<<<<< HEAD
               {c.overview.map((p) => <p key={p} style={body}>{p}</p>)}
+=======
+              <h2 style={h2}>{c.tagline}.</h2>
+              {c.overview.map((p) => <p key={p} style={body}>{p}</p>)}
+              <div style={{ marginTop: 32, padding: '22px 26px', borderRadius: 6, background: T.limeDim, border: '1px solid rgba(var(--lime-rgb),0.3)' }}>
+                <div style={{ fontSize: 12, letterSpacing: '0.12em', textTransform: 'uppercase', color: T.lime, marginBottom: 8 }}>The project in one sentence</div>
+                <div style={{ fontSize: 20, fontWeight: 500, lineHeight: 1.4 }}>Find what gets in the way, remove it, and prove the result with real numbers.</div>
+              </div>
+>>>>>>> origin/main
 
               <dl className="grid grid-cols-1 sm:grid-cols-3 gap-6" style={{ margin: '32px 0 0', paddingTop: 24, borderTop: `1px solid ${T.border}` }}>
                 {[['Timeline', [d.timeline]], ['Team', d.team], ['Tools', d.tools]].map(([k, v]) => (
